@@ -1,0 +1,4 @@
+__pycache__/
+*.db
+.env
+drug_db01.py

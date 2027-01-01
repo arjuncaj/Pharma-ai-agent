@@ -1,0 +1,19 @@
+[
+  {
+    "summary": "Example Drug A | dose: Example dose text | warnings: 1 | interactions: 1",
+    "flags": []
+  },
+  {
+    "summary": "Example Drug B | dose: not recorded | warnings: 0 | interactions: 1",
+    "flags": [
+      "Missing warnings - needs human review",
+      "Missing dose - needs human review"
+    ]
+  },
+  {
+    "summary": "Example Drug C | dose: Example dose text | warnings: 1 | interactions: 0",
+    "flags": [
+      "Missing interactions - needs human review"
+    ]
+  }
+]
